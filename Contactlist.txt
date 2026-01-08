@@ -1,0 +1,10 @@
+{
+    "jaskaran": {
+        "Phone no": 904332844,
+        "Email": "jdziwjop@fjd"
+    },
+    "harkaran": {
+        "Phone no": 2983948221,
+        "Email": "laskok@kdok"
+    }
+}
